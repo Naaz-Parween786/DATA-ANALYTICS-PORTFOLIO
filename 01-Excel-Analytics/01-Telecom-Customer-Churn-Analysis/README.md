@@ -1,6 +1,10 @@
 # 📉 Telecom Customer Churn & Revenue Retention Analysis
 
-![Telecom Churn Dashboard]()
+![Telecom Churn Dashboard](./churn_dashboard.png)
+
+### 🎥 Live Interactive Demo
+![Interactive Dashboard Demo](./churn_demo.gif)
+
 
 ## 1. Business Problem
 A subscription telecom provider serving **7,043 residential customers** experienced a **26.5% churn rate (1,869 lost subscribers)**, leaking **$139,131 in Monthly Recurring Revenue (MRR)** (~$1.67M annualized). Leadership needed visibility into which contract structures, service tiers, and tenure cohorts drove this attrition.

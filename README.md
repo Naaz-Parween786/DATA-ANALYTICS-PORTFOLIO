@@ -12,7 +12,7 @@ Welcome to my central **Data Analytics & Business Intelligence Portfolio**. Each
 | **[`02-PowerBI-Dashboards`](./02-PowerBI-Dashboards)** | Power BI · Power Query · Star Schema Modeling · DAX | Interactive multi-page executive reports & time-intelligence KPIs *(Coming Soon)* |
 | **[`03-SQL-Analytics`](./03-SQL-Analytics)** | MySQL · CTEs · Window Functions · Joins · Subqueries | Relational querying, cohort retention & RFM segmentation *(Coming Soon)* |
 | **[`04-Python-Data-Analysis`](./04-Python-Data-Analysis)** | Python · Pandas · NumPy · Matplotlib · Seaborn | Statistical EDA, hypothesis testing & behavioral segmentation *(Coming Soon)* |
-| **[`05-Multi-Tool-Capstones`](./05-Multi-Tool-Capstones)** | MySQL + Python + Power BI | End-to-end pipelines from raw database extraction to C-suite dashboards *(Coming Soon)* |
+| **[`05-Multi-Tool-Capstones`](./05-Multi-Tool-Capstones)** | MySQL + Python + Power BI | End-to-end pipelines from raw database extraction to C-suite dashboards |
 
 ---
 
